@@ -2,7 +2,7 @@
 
 一支 22.5 秒的一镜到底动效片，和一段能被你倒着滚回去的代码。
 
-线上：https://wanwu-replay.app.workbuddy.host/?sharecode=GM76WSCYMR
+线上：https://wanwu-replay-yjh.app.workbuddy.host/?sharecode=KDXX5RSN2J
 
 ## 这是什么
 
