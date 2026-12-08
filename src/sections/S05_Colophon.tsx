@@ -1,9 +1,8 @@
 import './colophon.css';
 
 const LINKS = [
-  { k: 'GitHub', v: 'github.com/1981819971', href: 'https://github.com/1981819971' },
-  { k: 'Email', v: '1981819971@qq.com', href: 'mailto:1981819971@qq.com' },
-  { k: 'Resume', v: '黄盛田 · PDF', href: '/resume.pdf' },
+  { k: 'GitHub', v: 'github.com/353388', href: 'https://github.com/353388' },
+  { k: 'Email', v: '17830245211@163.com', href: 'mailto:17830245211@163.com' },
 ];
 
 export default function S05_Colophon() {
@@ -22,7 +21,7 @@ export default function S05_Colophon() {
         </p>
 
         <p className="col-sign">
-          黄盛田 · 南开大学软件学院
+          杨家豪 · 重庆财经学院
         </p>
 
         <div className="col-links">
